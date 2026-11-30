@@ -1,0 +1,19 @@
+# Automation Workflow
+
+An automated social media management workflow designed to simplify and streamline content publishing across multiple platforms. The project uses **n8n and Make.com** to automate repetitive tasks, enabling content to be shared across LinkedIn, Twitter (X), and Telegram with minimal manual intervention.
+
+### Key Features
+- Automated content publishing across multiple social media platforms.
+- Integration with LinkedIn, Twitter (X), and Telegram.
+- Workflow automation using n8n and Make.com.
+- Reduced manual effort and repetitive tasks.
+- Power BI dashboard for monitoring and visualizing workflow-related data.
+
+### Technologies Used
+- n8n
+- Make.com
+- Power BI
+- Social Media APIs and Integrations
+
+### Objective
+To improve productivity by automating social media publishing processes and providing better visibility into workflow activities.
